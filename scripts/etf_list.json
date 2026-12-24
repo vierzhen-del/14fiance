@@ -353,6 +353,20 @@
       "region": "미국",
       "style": "개별주",
       "assetType": "stock"
+    },
+    {
+      "symbol": "TMF",
+      "name": "TMF (미국 장기국채 3배)",
+      "category": "채권·레버리지",
+      "region": "미국",
+      "style": "성장"
+    },
+    {
+      "symbol": "KORU",
+      "name": "KORU (MSCI 한국 3배)",
+      "category": "한국 지수·레버리지",
+      "region": "한국",
+      "style": "성장"
     }
   ],
   "kr": [
@@ -1144,6 +1158,90 @@
       "category": "미국 테마",
       "region": "미국",
       "style": "성장"
+    },
+    {
+      "symbol": "0094M0.KS",
+      "name": "RISE 코리아밸류업위클리고정커버드콜",
+      "category": "커버드콜(국내)",
+      "region": "한국",
+      "style": "배당"
+    },
+    {
+      "symbol": "0223A0.KS",
+      "name": "RISE 코스닥커버드콜액티브",
+      "category": "커버드콜(국내)",
+      "region": "한국",
+      "style": "배당"
+    },
+    {
+      "symbol": "0246X0.KS",
+      "name": "SOL 글로벌DRAM반도체플러스",
+      "category": "미국 테마",
+      "region": "글로벌",
+      "style": "성장"
+    },
+    {
+      "symbol": "0247S0.KS",
+      "name": "KIWOOM 글로벌MLCC&AI기판TOP4+",
+      "category": "미국 테마",
+      "region": "글로벌",
+      "style": "성장"
+    },
+    {
+      "symbol": "0261H0.KS",
+      "name": "KODEX 미국나스닥100미국채혼합50",
+      "category": "채권혼합",
+      "region": "미국",
+      "style": "안전"
+    },
+    {
+      "symbol": "0262Y0.KS",
+      "name": "SOL 200커버드콜액티브",
+      "category": "커버드콜(국내)",
+      "region": "한국",
+      "style": "배당"
+    },
+    {
+      "symbol": "0271B0.KS",
+      "name": "TIGER 글로벌LLM액티브",
+      "category": "미국·글로벌 테마 액티브(국내상장)",
+      "region": "글로벌",
+      "style": "성장"
+    },
+    {
+      "symbol": "0273T0.KS",
+      "name": "TIGER 미국3개지수액티브",
+      "category": "미국 지수(국내상장)",
+      "region": "미국",
+      "style": "성장"
+    },
+    {
+      "symbol": "0279A0.KS",
+      "name": "KIWOOM 미국반도체TOP10커버드콜",
+      "category": "커버드콜(국내)",
+      "region": "미국",
+      "style": "배당"
+    },
+    {
+      "symbol": "0279G0.KS",
+      "name": "ACE 미국AI TOP6 Plus",
+      "category": "미국 테마",
+      "region": "미국",
+      "style": "성장"
+    },
+    {
+      "symbol": "0280G0.KS",
+      "name": "SOL 마이크론커버드콜채권혼합",
+      "category": "채권·커버드콜",
+      "region": "미국",
+      "style": "배당"
+    },
+    {
+      "symbol": "455030.KS",
+      "name": "KODEX 미국달러SOFR금리액티브(합성)",
+      "category": "채권",
+      "region": "미국",
+      "style": "안전"
     }
   ]
 }
